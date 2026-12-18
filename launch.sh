@@ -8,7 +8,7 @@ if ! [[ -w "/data" ]]; then
 fi
 
 ID=123
-VER=100649
+VER=100685
 
 cd /data
 
